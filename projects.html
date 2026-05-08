@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ramya R.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">RAMYA<span>.</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <section class="section projects">
+            <div class="container">
+                <h2 class="reveal">My Projects</h2>
+                <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal" style="background: var(--bg-white); border-radius: 1.5rem; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                        <div class="project-img" style="height: 200px; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="project-info" style="padding: 1.5rem;">
+                            <h3 style="margin-bottom: 0.5rem;">Personal Portfolio</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                                A professional multi-page portfolio website built with HTML, CSS, and JavaScript.
+                            </p>
+                            <div class="project-tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                <span style="font-size: 0.8rem; background: var(--bg-light); padding: 0.2rem 0.8rem; border-radius: 20px;">HTML</span>
+                                <span style="font-size: 0.8rem; background: var(--bg-light); padding: 0.2rem 0.8rem; border-radius: 20px;">CSS</span>
+                                <span style="font-size: 0.8rem; background: var(--bg-light); padding: 0.2rem 0.8rem; border-radius: 20px;">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 Placeholder -->
+                    <div class="project-card reveal" style="animation-delay: 0.2s; background: var(--bg-white); border-radius: 1.5rem; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                        <div class="project-img" style="height: 200px; background: #f0f0f0; display: flex; align-items: center; justify-content: center; color: #ccc; font-size: 3rem;">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="project-info" style="padding: 1.5rem;">
+                            <h3 style="margin-bottom: 0.5rem;">Future Project</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                                This space is reserved for an upcoming exciting project I am currently working on.
+                            </p>
+                            <div class="project-tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                <span style="font-size: 0.8rem; background: var(--bg-light); padding: 0.2rem 0.8rem; border-radius: 20px;">In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ramya R. All rights reserved.</p>
+            <div class="social-links" style="margin-top: 1rem; display: flex; justify-content: center; gap: 1.5rem;">
+                <a href="mailto:ramyaramachandra2005@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
